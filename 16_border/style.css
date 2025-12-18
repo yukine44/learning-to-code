@@ -1,0 +1,66 @@
+* {
+	font-family: Arial, Helvetica, sans-serif;
+	background-color: rgb(65, 100, 131);
+}
+
+.border-1 {
+	border: 5px solid brown;
+	border-bottom-width: 4px;
+
+}
+
+#atas-solid{
+	border-top-width: 4px;
+	border-top-style: solid;
+}
+#kiri-solid{
+	border-color: blueviolet;
+	border-left-width:4px ;
+	border-left-style: solid;
+}
+
+#kiri-double{
+	border-color: blue;
+	border-left-width:4px ;
+	border-left-style: double;
+}
+
+#bawah-dotted{
+	border-color: crimson;
+	border-left-width:4px ;
+	border-bottom-style: dotted;
+}
+
+#kanan-dashed{
+	border-color: greenyellow;
+	border-right-width:4px ;
+	border-right-style: dashed;
+}
+
+.border-2{
+	border-color: darkgreen;
+	border-style: solid;
+	/* Seluruhnya sama*/
+	border-width: 20px 5px;
+}
+
+.border-3{
+	border-color: darkgreen;
+	border-style: solid;
+	/* untuk atas-bawah dan kiri-kanan */
+	border-width: 20px 5px;
+}
+
+.border-4{
+	border-color: darkgreen;
+	border-style: solid;
+	/* untuk urutan = atas-kanan-bawah-kiri */
+	border-width: 5px 10px 15px 20px;
+}
+
+.border-5{
+	border-color: darkgreen;
+	border-style: solid;
+	/* untuk atas-bawah dan kiri-kanan */
+	border-width: 20px 5px;
+}

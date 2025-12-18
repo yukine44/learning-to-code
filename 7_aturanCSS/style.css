@@ -1,0 +1,38 @@
+*{
+    font-family: Arial;
+}
+
+/* aturan terakhir */
+i{
+    color: green;
+}
+i{
+    color: red;    /* yang di ambil yang ini*/
+}
+
+/* specific */
+b {
+    color: deeppink;
+
+}
+
+p b {
+    color: brown !important;
+}
+
+p b {
+    color: blueviolet;
+
+}
+p b {
+    font-size: 150%;
+}
+
+/* studi kasus */
+p{
+    font-size: 100%;
+}
+
+p#pendahuluan{
+    font-size: 75%;
+}

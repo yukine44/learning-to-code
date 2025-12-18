@@ -1,0 +1,53 @@
+/* universal selektor */
+*{
+    font-family: Tahoma;
+}
+
+/* type selektor */
+h1{
+    font-size: 30px;
+}
+
+/* class selektor */
+
+.Artikel{
+    color: darkred;
+}
+
+h2.Artikel{
+    font-size: 20px;
+}
+
+.credit{
+    font-size: 12px;
+}
+
+.penulis{
+    color: darkslateblue;
+}
+
+.tanggal{
+    color: deepskyblue;
+}
+
+/* id selektor */
+#Artikel{
+    color: darkgoldenrod;
+}
+
+/* child selektor */
+p>span{
+    color: violet;
+}
+
+/* first child */
+
+h3+p{
+    color: darkgreen;
+    font-size: 16;
+}
+
+/* all child */
+h1~p{
+    text-align: justify;
+}

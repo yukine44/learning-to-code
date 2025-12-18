@@ -1,0 +1,32 @@
+body{
+    background-color: rgb(180, 255, 239);
+    color: rgb(0, 0, 0);
+}
+
+#artikel{
+background-color: aliceblue;
+    padding: 20px;
+}
+
+h1{
+    background-color: rgb(216, 255, 124);
+    padding: 10px ;
+}
+h2{
+    background-color: rgba(179, 255, 0, 0.3);
+    padding: 10px ;
+}
+/* hue = 0-360 */
+/* satural = 0%-100% */
+/* lighnests = 0%-100% */
+p.paragraf1{
+    background-color: hsl(250,100%,50%);
+    padding: 10px;
+}
+
+/* alpha = 0-1 */
+P.paragraf2{
+    background-color: hsla(150, 70%, 50%, 0.5);
+    padding: 10px;
+
+}

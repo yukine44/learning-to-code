@@ -1,0 +1,36 @@
+/* color */
+
+/* foreground color */
+
+/* color name */
+
+h1{
+    color: darkblue;
+}
+
+/* hex code */
+h2{
+    color: #55ff2a;
+}
+
+/* rgb value */
+
+p {
+    color: rgb(0, 0, 226);
+}
+
+/* background color */
+body{
+    background-color: #52ac9d;
+}
+
+h1{
+    background-color: blue;
+}
+
+h2{
+    background-color: chocolate;
+}
+p{
+    background-color: greenyellow;
+}

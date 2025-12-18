@@ -1,0 +1,38 @@
+*{
+	font-family: Verdana, Geneva, Tahoma, sans-serif;
+	background-color: rgb(134, 155, 84);
+}
+
+h1{
+	width: 100px;
+	height: 50px;
+	text-align: center;
+}
+
+.border{
+	border: 5px solid;
+}
+.padding-1{
+	background-color: aqua;
+	padding: 20px;
+}
+
+.padding-2{
+	background-color: blue;
+	/*       atas bawah kiri kanan */
+	padding: 20px 50px;
+}
+
+.padding-3{
+	background-color: rgb(255, 107, 243);
+	/*       atas kiri kanan bawah */
+	padding: 5px  20px 50px;
+}
+
+.padding-4{
+	background-color: rgb(255, 102, 64);
+	/*       atas kanan bawah kiri */
+	padding: 15px 60px  50px  10px ;
+}
+
+

@@ -1,0 +1,23 @@
+h1{
+	font-family: Georgia;
+	font-size: xx-large;
+	font-weight: normals;
+}
+
+.credit{
+	font-family: Verdana;
+	font-size: 13px;
+	font-weight: bold;
+	text-decoration: underline;
+}
+
+.tautan{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 80%;
+	font-style: italic;
+	text-decoration: none;
+}
+p.intro{
+	font-family: 'Segoe UI';
+	font-size: 1.5em;
+}
